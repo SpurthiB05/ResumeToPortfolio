@@ -1,7 +1,10 @@
 import React, { createContext, useContext, useState, useCallback } from 'react';
 import axios from 'axios';
 
-const api = axios.create({ baseURL: '/api', timeout: 60000 });
+const api = axios.create({ 
+  baseURL: 'https://resumetoportfolio.onrender.com/api', 
+  timeout: 60000 
+});
 const Ctx = createContext(null);
 
 export function PortfolioProvider({ children }) {
